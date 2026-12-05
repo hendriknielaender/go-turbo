@@ -146,7 +146,7 @@ enrichment, accepting a durable command for later processing, or switching an
 expensive exact result to a documented approximation.
 
 Define activation, maximum staleness, authorization behavior, user-visible
-signal, and exit criteria. Never bypass security checks, accounting, or durable
-write requirements as a performance fallback. Exercise degraded behavior in
-tests and drills; code reached only during an incident is otherwise untested
-production code.
+signal, and exit criteria. Security checks, accounting, and durable write
+requirements stay in force in every performance fallback. Exercise degraded
+behavior in tests and drills; code reached only during an incident is otherwise
+untested production code.

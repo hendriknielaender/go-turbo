@@ -46,7 +46,7 @@ For a running service: `/debug/pprof/profile?seconds=30` under load,
 
 **3. Read the code along the actual hot path.** Trace the real call flow for the
 operation in question, not the whole repo, and check each rung of the ladder in
-`skills/go-turbo/SKILL.md` in order.
+[go-turbo](../go-turbo/SKILL.md) in order.
 
 **4. Rank by expected impact.** Biggest win first. Effort and risk are secondary
 but stated, because a 30% win behind an unsafe rewrite may lose to a 10% win
@@ -104,7 +104,7 @@ wastes the user's afternoon.
 
 For profile interpretation read the relevant sections of
 [pprof.md](../go-turbo/references/pprof.md); for a diagnosis tag's
-domain, use the routing table in `skills/go-turbo/SKILL.md`.
+domain, use the routing table in [go-turbo](../go-turbo/SKILL.md).
 
 ## Boundaries
 
