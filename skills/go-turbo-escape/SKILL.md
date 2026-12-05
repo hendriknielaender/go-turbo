@@ -1,6 +1,6 @@
 ---
 name: go-turbo-escape
-description: Audit Go heap escapes: what escapes, why, and which are worth fixing.
+description: "Audit Go heap escapes: what escapes, why, and which are worth fixing."
 argument-hint: "[package or path]"
 disable-model-invocation: true
 ---

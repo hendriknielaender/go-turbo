@@ -75,7 +75,8 @@ Check these failure modes:
 - **Timed setup:** building fixtures, opening connections, or generating random
   data inside the loop measures setup. Move it out unless setup is the target.
 - **Accumulating state:** appending forever, filling a map, or advancing a reader
-  makes every iteration different. Reset state deliberately.
+  makes every iteration different. Start each iteration from the same
+  conditions.
 - **Hidden setup cost:** pooling or reusing an object outside the loop measures a
   warm path. Include a separate cold benchmark if initialization matters.
 - **Error-path drift:** ignoring errors can turn later iterations into a cheap

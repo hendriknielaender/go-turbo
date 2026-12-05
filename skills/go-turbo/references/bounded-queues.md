@@ -61,7 +61,7 @@ func (q *Queue[T]) Receive(ctx context.Context) (T, error) {
 ```
 
 This example intentionally has no `Close`; lifecycle ownership differs by
-service, and receiving from a closed channel without checking the second
+service, and receiving from a closed channel while ignoring the second (ok)
 result would fabricate zero-value work forever. Production shutdown must stop
 admission, drain or cancel according to contract, then stop workers.
 

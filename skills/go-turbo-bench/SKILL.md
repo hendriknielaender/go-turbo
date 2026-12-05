@@ -1,6 +1,6 @@
 ---
 name: go-turbo-bench
-description: Write, run, and read Go benchmarks you can trust.
+description: Write, run, and read trustworthy Go benchmarks.
 argument-hint: "[function or package]"
 disable-model-invocation: true
 ---

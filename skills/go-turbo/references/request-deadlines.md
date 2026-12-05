@@ -1,8 +1,8 @@
 # Timeouts, Cancellation, and Retries
 
-Every wait needs a bound and every retry needs a budget. An unbounded call and
-an unbudgeted retry are the two mechanisms that turn a slow dependency into an
-outage of your own.
+Every wait needs a bound and every retry needs a budget. A call without a bound
+and a retry without a budget are the two mechanisms that turn a slow dependency
+into an outage of your own.
 
 Bound each phase according to what it means:
 
@@ -22,10 +22,10 @@ protocol-level idle heartbeats or resettable read/write deadlines where the
 connection API permits them. Keep an overall business deadline only when the
 stream itself has a finite lifetime.
 
-Server and client phase timeouts do not replace context propagation. Pass the
-request context through database, RPC, queue, and channel operations. A timeout
-that returns to the caller while work continues merely converts latency into
-hidden load.
+Server and client phase timeouts are no substitute for context propagation.
+Pass the request context through database, RPC, queue, and channel operations.
+A timeout that returns to the caller while work continues merely converts
+latency into hidden load.
 
 Retries require a separate, finite budget. Retry only operations whose effects
 are safe to repeat, only when request bodies are replayable, and with backoff,

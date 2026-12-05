@@ -47,8 +47,8 @@ Additional high-value server rules:
 - stop admitting requests before graceful drain and give shutdown a deadline.
 
 `Server.Shutdown` and signal ownership are covered in
-[Graceful Shutdown](graceful-shutdown.md). Hijacked
-and upgraded connections need their own drain protocol.
+`references/graceful-shutdown.md`. Hijacked and upgraded connections need their
+own drain protocol.
 
 ## Profile under network-shaped load
 

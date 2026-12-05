@@ -45,7 +45,7 @@ queueing, network, or system effect. A microbenchmark is one valid form of
 evidence, and it supports only a microbenchmark claim.
 
 **3. Fix the highest rung that applies.** Work down the ladder in
-`skills/go-turbo/SKILL.md`. A fix found high on the ladder usually makes the ones
+[go-turbo](../go-turbo/SKILL.md). A fix found high on the ladder usually makes the ones
 below it unnecessary.
 
 **4. One change per measurement.** Bundling three optimizations and measuring
@@ -96,7 +96,7 @@ non-performance reasons, stated as such.
   change once those conditions are clear.
 - **Paid wins need evidence and a comment.** `sync.Pool`, zero-copy sharing,
   lock-free structures, `unsafe`, GC tuning — each ships with the representative
-  measurement and the `turbo:` comment specified in `skills/go-turbo/SKILL.md`.
+  measurement and the `turbo:` comment specified in [go-turbo](../go-turbo/SKILL.md).
 
 - **`-race` is mandatory for concurrency changes.** A data race is not a
   performance tradeoff.
@@ -132,4 +132,4 @@ API changes need the user's agreement first. For a fresh implementation use
 
 For benchmark hygiene read the relevant sections of
 [comparing-benchmarks.md](../go-turbo/references/comparing-benchmarks.md); for pattern detail, use
-the routing table in `skills/go-turbo/SKILL.md`. Scoped to the current task.
+the routing table in [go-turbo](../go-turbo/SKILL.md). Scoped to the current task.

@@ -38,5 +38,5 @@ correctness and evidence gates. Defined in
 ## The rules behind all of them
 
 The performance ladder, the evidence gate, and the reference map live in
-`skills/go-turbo/SKILL.md`. Read it there rather than from a summary — the ladder
+[go-turbo](../go-turbo/SKILL.md). Read it there rather than from a summary — the ladder
 is what decides what these skills do.

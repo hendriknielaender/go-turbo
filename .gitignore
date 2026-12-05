@@ -7,3 +7,6 @@ __pycache__/
 default.pgo
 node_modules/
 dist/
+
+# SkillEvaluator Tier 3 run output
+skills/*/evals/results/
