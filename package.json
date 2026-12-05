@@ -1,6 +1,6 @@
 {
   "name": "go-turbo",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Evidence-driven Go performance engineering skills for coding agents",
   "repository": {
