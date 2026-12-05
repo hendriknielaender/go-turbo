@@ -1,6 +1,6 @@
 ---
 name: go-turbo-audit
-description: Audit a whole Go repo for performance: ranked hotlist plus measurement coverage.
+description: "Audit a whole Go repo for performance: ranked hotlist plus measurement coverage."
 argument-hint: "[path]"
 disable-model-invocation: true
 ---
